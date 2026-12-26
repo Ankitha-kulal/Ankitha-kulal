@@ -1,6 +1,6 @@
 <img src="./banner.svg" alt="Ankitha Vasu Kulal, AI Engineer, Hyderabad" width="100%"/>
 
-[**LinkedIn ↗**](https://www.linkedin.com/in/ankitha-kulal23) &nbsp;·&nbsp; [**YouTube ↗**](https://www.youtube.com/@AankhiOfficials)
+<a href="https://www.linkedin.com/in/ankitha-kulal23"><img src="./linkedin.svg" alt="LinkedIn" height="42"/></a>&nbsp;&nbsp;<a href="https://www.youtube.com/@AankhiOfficials"><img src="./youtube.svg" alt="YouTube" height="42"/></a>
 
 ### About me
 
