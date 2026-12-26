@@ -7,15 +7,24 @@
 
 </div>
 
-## About me
+<div align="center">
 
-I work at Solugenix in Hyderabad, where I build AI agents and RAG systems for customer experience. Mostly that's Python and FastAPI, with some React when something needs a screen, and AWS to get it running.
+<img src="https://img.shields.io/badge/ABOUT%20ME-5B21B6?style=for-the-badge" alt="ABOUT ME" height="36"/>
 
-The part I care about most is making sure the answers hold up: grounded in real sources, properly evaluated, and checked by a person before anything important happens.
+</div>
+
+- 💼 Associate Software Engineer at **Solugenix**, Hyderabad
+- 🤖 I build **AI agents** and **RAG systems** for customer experience
+- 🐍 Mostly **Python** and **FastAPI**, with **React** on the front and **AWS** to run it
+- ✅ I like answers that are grounded, tested and checked by a person when it matters
+- 🎓 Computer Science grad from **Alva's Institute of Engineering and Technology** (2025)
+- 🏅 Received the **Empathy in Action Award** at Solugenix
 
 <div align="center">
 
-## ✨ What I Do
+<br/>
+
+<img src="https://img.shields.io/badge/WHAT%20I%20DO-5B21B6?style=for-the-badge" alt="WHAT I DO" height="36"/>
 
 <table>
 <tr>
@@ -25,7 +34,9 @@ The part I care about most is making sure the answers hold up: grounded in real 
 </tr>
 </table>
 
-## 🛠️ Tech Stack
+<br/>
+
+<img src="https://img.shields.io/badge/TECH%20STACK-5B21B6?style=for-the-badge" alt="TECH STACK" height="36"/>
 
 <table>
 <tr><td>🤖 <b>AI</b></td><td>
@@ -71,12 +82,9 @@ The part I care about most is making sure the answers hold up: grounded in real 
 </td></tr>
 </table>
 
-## 🏅 Highlights
+<br/>
 
-**Empathy in Action Award**, Solugenix<br/>
-**B.E. in Computer Science**, Alva's Institute of Engineering and Technology (2025)
-
-## 📈 GitHub Streak
+<img src="https://img.shields.io/badge/GITHUB%20STREAK-5B21B6?style=for-the-badge" alt="GITHUB STREAK" height="36"/>
 
 <img src="https://streak-stats.demolab.com/?user=ankitha-kulal&theme=radical&hide_border=true" alt="GitHub streak"/>
 
